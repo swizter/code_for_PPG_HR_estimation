@@ -1,0 +1,1 @@
+"""Continuous waveform sequence challenger."""

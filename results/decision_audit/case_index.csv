@@ -1,0 +1,5 @@
+case,cohort,stem,method,start,last
+corrective,PPG-DaLiA,PPG-DaLiA__S15,classic,58,62
+harmful,PPG-DaLiA,PPG-DaLiA__S2,classic,4264,4268
+stable_hold,PPG-DaLiA,PPG-DaLiA__S1,classic,504,504
+trapped_hold,PPG-DaLiA,PPG-DaLiA__S1,classic,1076,1080

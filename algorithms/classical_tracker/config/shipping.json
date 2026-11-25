@@ -1,0 +1,9 @@
+{
+  "obs": "pulse_clean",
+  "extra": 0.0,
+  "load": 1.1,
+  "anchor": 0.0,
+  "track": "path105",
+  "power": 1.0,
+  "display": "guard"
+}

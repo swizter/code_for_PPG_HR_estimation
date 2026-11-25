@@ -1,0 +1,2 @@
+# Preserve the distributed byte representation so SHA256SUMS is portable.
+* -text

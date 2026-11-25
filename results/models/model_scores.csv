@@ -1,0 +1,19 @@
+kind,study,model,dataset,validation,mae_bpm,persons,reference_points,finite_positive_predictions,source,locator
+local,ours,GRU,BAMI-II,mixed_subject_3fold,2.003,23,8303,8303,../classical/events.csv.gz,BAMI-II / gru
+local,ours,GRU,WESAD,dataset_holdout,4.047,15,43385,43385,../classical/events.csv.gz,WESAD / gru
+local,ours,GRU,PPG-DaLiA,mixed_subject_3fold,4.572,15,129169,129169,../classical/events.csv.gz,PPG-DaLiA / gru
+local,ours,GRU,GalaxyPPG,mixed_subject_3fold,2.152,23,86411,86411,../classical/events.csv.gz,GalaxyPPG / gru
+paper,Chung2020,CNN-LSTM,BAMI-II,ISPC_BAMI-I_train_BAMI-II_test,1.46,23,,,https://doi.org/10.1109/ACCESS.2020.2981956,Table 1
+paper,Reiss2019,CNN ensemble,WESAD,within_dataset_leave_one_session_out,7.47,15,,,https://doi.org/10.3390/s19143079,Table 9
+paper,Reiss2019,CNN ensemble,PPG-DaLiA,within_dataset_leave_one_session_out,7.65,15,,,https://doi.org/10.3390/s19143079,Table 10
+paper,Bieri2023,BeliefPPG online,BAMI-II,within_dataset_leave_one_session_out,1.48,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 LoSo
+paper,Bieri2023,BeliefPPG online,WESAD,within_dataset_leave_one_session_out,4.28,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 LoSo
+paper,Bieri2023,BeliefPPG online,PPG-DaLiA,within_dataset_leave_one_session_out,3.57,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 LoSo
+paper,Bieri2023,BeliefPPG online,BAMI-II,mixed_dataset_5fold,1.32,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 fivefold
+paper,Bieri2023,BeliefPPG online,WESAD,mixed_dataset_5fold,3.81,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 fivefold
+paper,Bieri2023,BeliefPPG online,PPG-DaLiA,mixed_dataset_5fold,3.74,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 fivefold
+paper,Bieri2023,BeliefPPG online,BAMI-II,dataset_holdout,2.90,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 dataset holdout
+paper,Bieri2023,BeliefPPG online,WESAD,dataset_holdout,3.88,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 dataset holdout
+paper,Bieri2023,BeliefPPG online,PPG-DaLiA,dataset_holdout,4.26,,,,https://proceedings.mlr.press/v216/bieri23a/bieri23a.pdf,Table 1 dataset holdout
+paper,Ananthakumar2026,Right-wrist KD student,GalaxyPPG,within_dataset_subject_holdout,6.36,,,,https://openreview.net/pdf/f19cbc990fbf29d8e1783e673c0b13c9d91d4c91.pdf,Table 7 and preceding paragraph
+paper,Burrello2021,Q-PPG-L INT8,PPG-DaLiA,within_dataset_four_groups_three_train_rotate_one_test_remaining_validation,4.41,15,,,https://arxiv.org/pdf/2203.14907v1,Table IV Q-PPG-L (int8)

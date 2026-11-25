@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or the released benchmark data, please cite the accompanying manuscript and the original datasets."
+title: "Code and data for a reproducible wrist PPG heart-rate tracking benchmark"
+type: software
+version: 1.0.0
+license: PolyForm-Noncommercial-1.0.0
+authors:
+  - family-names: Shen
+    given-names: Hongyi
+  - family-names: Wen
+    given-names: Xingshuo
+  - family-names: Xue
+    given-names: Yao
+  - family-names: Yang
+    given-names: Quanqi
+  - family-names: Xiao
+    given-names: Xuezhen
+  - family-names: Zhang
+    given-names: Ming
+  - family-names: Hocher
+    given-names: Berthold
+  - family-names: Zhao
+    given-names: Dating
+  - family-names: Ao
+    given-names: Xueren
+  - family-names: Fei
+    given-names: Zhongjie
+  - family-names: Weng
+    given-names: Yuhan
+repository-code: "https://github.com/swizter/code_for_PPG_HR_estimation"

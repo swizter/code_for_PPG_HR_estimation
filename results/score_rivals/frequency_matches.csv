@@ -1,0 +1,17 @@
+cohort,source,readings
+BAMI-II,both,47
+BAMI-II,hr_multiple_only,17
+BAMI-II,motion_only,29
+BAMI-II,other,118
+GalaxyPPG,both,205
+GalaxyPPG,hr_multiple_only,665
+GalaxyPPG,motion_only,445
+GalaxyPPG,other,5474
+PPG-DaLiA,both,47
+PPG-DaLiA,hr_multiple_only,902
+PPG-DaLiA,motion_only,2230
+PPG-DaLiA,other,23306
+WESAD,both,19
+WESAD,hr_multiple_only,313
+WESAD,motion_only,490
+WESAD,other,7288

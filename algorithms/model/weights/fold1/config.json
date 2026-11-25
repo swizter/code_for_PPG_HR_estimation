@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "diffusion_bpm": 0.0,
+    "jump_probability": 1.0,
+    "evidence_power": 1.0
+  },
+  "feature_version": "morph31",
+  "fs_hz": 20,
+  "emission_hz": 1,
+  "training_target": "reference HR only",
+  "correction_file": null,
+  "fold": 1,
+  "window": 9,
+  "v2_branches": {
+    "sequence": {
+      "file": "sequence.npz",
+      "strength": 0.5,
+      "sha256": "298f64455d5039d9fe663c1d00940ee9b3f2d92e455877eb5448ede61f66871e"
+    }
+  },
+  "optical_integrity": true,
+  "validation_freeze_sha256": "965ad4fb43dfad14db9d2e78fa4b6035f9a7ea6a8ea9a217142fd609d2e62cc1",
+  "observer_sha256": "7fb93e978130de2410f4dbee8e3f91628f6389d189d27ade4c1802397619ef67"
+}

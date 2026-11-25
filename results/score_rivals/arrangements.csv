@@ -1,0 +1,17 @@
+cohort,arrangement,readings
+BAMI-II,both,90
+BAMI-II,far_only,121
+BAMI-II,near_only,7164
+BAMI-II,neither,159
+GalaxyPPG,both,2112
+GalaxyPPG,far_only,4677
+GalaxyPPG,near_only,71925
+GalaxyPPG,neither,6248
+PPG-DaLiA,both,6633
+PPG-DaLiA,far_only,19852
+PPG-DaLiA,near_only,80247
+PPG-DaLiA,neither,21325
+WESAD,both,1884
+WESAD,far_only,6226
+WESAD,near_only,28630
+WESAD,neither,6070

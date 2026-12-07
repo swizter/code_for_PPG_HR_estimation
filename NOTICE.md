@@ -1,4 +1,5 @@
 # License scope
+Required Notice: Copyright Hongyi Shen, ZENOWELL LIMITED (https://github.com/swizter/code_for_PPG_HR_estimation.git)
 
 The PolyForm Noncommercial License 1.0.0 in `LICENSE` applies only to material for which the repository's authors or contributors hold the necessary rights, including the project-authored source code, trained model weights, analysis scripts, documentation, figures, and result summaries.
 
